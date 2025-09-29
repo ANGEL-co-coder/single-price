@@ -1,0 +1,75 @@
+ #{
+    margin: 0%;
+    padding: 0%;
+ }
+ body{
+    display: flex;
+    align-items: center;
+    background-color: hsl(204, 43%, 93%);
+    text-align: center;
+    min-height: 100vh;
+    justify-content: center;
+    flex-direction: column;
+ }
+ main{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+ }
+ .pain{
+   color: hsl(218, 22%, 67%);
+   padding-left: 10px;
+ }
+ span{
+   font-size: small;
+   color: hsl(204, 43%, 93%);
+ }
+ .are{
+   color: hsl(203, 44%, 93%); 
+ }
+ .wel{
+   color: hsl(179, 62%, 43%);
+   padding-left: 1px;
+   text-align: left;
+ }
+ .love{
+   color:  hsl(71, 73%, 54%);
+   text-align: left;
+ }
+ .we{
+    background-color: white;
+    padding-top:3px;
+    padding-bottom:3px ;
+    width: 610px;
+    overflow: hidden;
+ }
+ .date{
+  background-color:hsl(204, 43%, 93%);
+ }
+ .were{
+   color: hsl(204, 43%, 93%); 
+    background-color:  hsl(179, 62%, 43%);
+    width: 247px;
+    margin: 0px -10px 0px 2px;
+ }
+.once{
+   background-color: hsl(71, 73%, 54%);
+   width: 150px;
+   justify-self: center;
+   padding: 10px;
+   border-radius: 10px;
+   margin-bottom: 20px;
+}
+.any{
+   background-color: hsla(179, 62%, 43%, 0.662);
+   color: hsl(204, 43%, 93%);
+   width: 375px; 
+   font-size:medium;
+   border-radius: 0px 0px 10px 0px;
+}
+.the{
+   display: flex;
+   flex-direction: row;
+}
